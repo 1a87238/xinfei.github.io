@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title> document</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+<style>
+    p{
+        line-height:5px;
+    }
+</style>
+</head>
+
+<body >
+    <p style="background-color: aquamarine; text-align: center;">党飞飞的空间</p>
+ <pre><b>引言</b>
+      悟世学前端感怀​
+                --作者:党飞飞
+半生逐利意蹉跎，始悟平凡是至和。​
+俗事扰心终过客，流年刻面已秋波。​
+敲屏初习前端技，代码新铺未来坡。​
+莫叹韶华多逝水，指尖有路向云歌。</pre>
+ <hr/>
+<img src="../css/images/[lab.magiconch.com][One-Last-Image]-1758810394568.jpg" height="100px" width="100px" alt="这是一张图" >
+<hr/>
+<p>这是pre元素的效果,包括了空格与回车键</p>
+<span><i>style样式引用到html中有3种方式:内部、外部、行内；</i></span><span><b>此处没有换行是因为span为行内元素；</b></span>
+<span style="background-color: brown;">这是应用background设置的背景；</span><span style="color:green">这是绿色文本,用字体颜色color所设置;</span>
+<span style="font-family: kaiti;">字体发生了改变，此处为楷体，应用font-family字体所设置；字体默认大小为16px；</span>
+<br/>
+<p style="font-size:50px; text-align: center; background-color: aqua;" >我一定可以成功</p>
+<span><strong>注意：</strong>刚才使用span元素不能是文本内容居中，思来想去终于知道他是一个<ins>行内</ins>元素,上面这段又大又居中</span>
+</body>
+</html>
