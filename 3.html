@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-cn">
+<head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scal=1.0">
+        <title>第三天</title>
+</head>    
+<body>
+<h2 id="first">链接:a标签</h2>
+<a href="https://www.baidu.com" target="_top">百度一下</a>
+<span><b>总结：</b>这里用到了href属性与target属性，其中_self默认，_blank新建标签页，_parent父框架中，_top窗口的整个主题文档</span>
+<h3>将图片作为链接</h3>
+<a href="https://www.baidu.com"><img src="../css/images/[lab.magiconch.com][One-Last-Image]-1758810394568.jpg"  style="width: 200px; height:200px;"></a>
+<h3>链接到电子邮件</h3>
+<a href="mailto:1361271280@qq.com">发送电子邮件</a>
+<span>通过在href属性中使用mailto来创建连接,自动打开电子邮件程序发送给指定用户</span>
+<h3>按钮作为链接:需使用js脚本（特定事件发生时执行特定的操作）</h3>
+<button onclick="document.location">点我</button>
+<a href="../html/index.html">点我跳转</a>
+<h2>链接颜色(更改默认样式)</h2>
+<p>HTML 链接根据其是否被访问、未被访问或处于活动状态，会以不同的颜色显示。</p>
+<span>a:link {
+  color: green;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:visited {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+a:link, a:visited {
+  background-color: #f44336;
+  color: white;
+  padding: 15px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: red;
+}
+</span>
+<h2>创建书签（帮助读者快速定位）</h2>
+<a href="#first">调转到链接a标签</a>
+<a href="../html/index.html#second">点我</a>
+</body>
+</html>

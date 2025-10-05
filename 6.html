@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-cn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    .father{
+        background-color:red;
+        overflow: auto;
+    }
+    .father>div{
+        width: 33%;
+        float: left;
+        width: 520px;
+        height: 520px;
+    }
+    .first>div{
+        width: 32%;
+        height: 250px;
+        display: inline-block;
+    }
+    iframe{
+        border:1px solid red;
+    }
+</style>
+
+</head>
+<body>
+    <h1 id="diyikuai"><a href="../html/5.html#dierkuai">浮动时元素快并排依次排列</a></h1>
+    <div class="father">
+        <div class="son1" style="background-color: aqua;">
+        今天是国庆节放假第四天
+        </div>
+         <div class="son2" style="background-color: blueviolet;">
+        我很开心
+        </div>
+        <div class="son3" style="background-color: brown;">
+        希望在以后的日子里，每天开心快乐
+        </div>
+    </div>
+    <h1><a href="#diyikuai">行内块级元素(通过使用display属性将块级元素变更inline-block)</a></h1>
+       <div class="first">
+        <div class="" style="background-color:rgb(235,212,250) ;">
+        今天是国庆节放假第四天
+        </div>
+         <div class="son2" style="background-color:hsl(250, 25%, 35%) ;">
+        我很开心
+        </div>
+        <div class="" style="background-color: #f1d1b1;">
+        希望在以后的日子里，每天开心快乐
+        </div>
+    </div>
+    <h1>内联框架iframe（在一个页面中显示另一个页面）</h1>
+        <iframe src="../" name="iframe_a" title="di5天文档" width="500px" height="500px"></iframe>
+        <p><a href="https://cn.bing.com/search?qs=SC&pq=baidu&sk=CSYN1UAS6MT1SC8&sc=21-5&pglt=41&q=%E7%99%BE%E5%BA%A6%E4%B8%80%E4%B8%8B%E4%BD%A0%E5%B0%B1%E7%9F%A5%E9%81%93&cvid=702eb758c79e40b2bc6e73ad1103bca3&gs_lcrp=EgRlZGdlKgYIAhAAGEAyBggAEEUYOzIGCAEQLhhAMgYIAhAAGEAyBggDEC4YQDIGCAQQABhAMgYIBRBFGDwyBggGEEUYPDIGCAcQRRg8MgYICBBFGDzSAQg0OTcxajBqMagCCLACAQ&FORM=ANNTA1&adppc=EdgeStart&PC=NMTS" target="iframe_a">点我打开内联框架</a></p>
+        <p>这里其实有很多问题</p>
+        
+            <img src="../css/images/image.png" alt="cc">
+        <h1>文件路径</h1>
+        <img src="/aa/1759020985250.png">
+        <img src="aa/1.png">
+        <img src="aa/2.png" width="1000px" height="1000px">
+        <img src="D:\dff\图片\732cad6023c7b29ef0f649647d92f88.jpg">
+</body>
+</html>

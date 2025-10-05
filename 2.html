@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-cn">
+<head>
+    <meta charset="uTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>document</title>
+    <link rel="stylesheet" href="../css/style.css">
+<style>
+    #neibu {
+          color:red;
+    }
+</style>
+</head>
+<body>
+<h2>颜色</h2>
+<p>设置颜色有四种方式：颜色名称、RGB（A）、HSL(A)、HEX</p>
+<span style="border:2px solid red">这是red的作用效果</span>
+<span>RGBA分别代表red、green、blue、不透明度;语法rgb(a,b,c),<b>范围：</b>0到255；</span>
+<span style="background-color:rgb(55,55,55);color:white;"><i>三个颜色相等时为灰色 a=b=c;</i></span>
+<span>hsla代表了色相、饱和度、亮度、不透明度;语法：hsl(a,b,c,d);色相范围：0到360,其余两项是百分比饱和度0代表灰色,1全色;亮度0为黑色，1代表白色</span>
+<span>16进制hex,语法：#000000</span>
+<h2>css样式:层叠样式表</h2>
+<p>可以用于控制颜色、字体、文本大小、元素之间的间距、元素定位、布局方式、背景图像、背景颜色、不同设备和屏幕尺寸的不同显示等。</p>
+<h3 style="color:blue">这是行内样式控制</h3>
+<p style="color:#556311">这是16进制效果</p>
+<p id="neibu">内部样式</p>
+<p id="wailian">这是外联天蓝色字体</p>
+<p style="border:2px solid; padding:5px ">这是内边距padding</p><!--原来如此它是一个块级元素-->
+<span style="border:2px solid; padding:5px ">这是内边距padding</span>
+</body>
+</html>
